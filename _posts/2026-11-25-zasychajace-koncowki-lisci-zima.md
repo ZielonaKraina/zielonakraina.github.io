@@ -5,7 +5,7 @@ description: "Końcówki liści brązowieją i zasychają w sezonie grzewczym? S
 category: "Problemy i choroby"
 ---
 
-Zasychające końcówki liści to częsty problem w sezonie grzewczym. Liście roślin doniczkowych brązowieją na końcach, wysychają i robią się kruche. Dotyczy to dracen, zielistek, kalatei i wielu innych gatunków. Zwykle nie stoi za nim choroba, tylko warunki w mieszkaniu. Zmiana kilku nawyków często wystarcza, żeby nowe liście rosły zdrowe.
+**Zasychające końcówki liści** to częsty problem w sezonie grzewczym. Liście roślin doniczkowych brązowieją na końcach, wysychają i robią się kruche. Dotyczy to **dracen, zielistek, kalatei i wielu innych gatunków**. Zwykle nie stoi za tym choroba, tylko **warunki w mieszkaniu**. Zmiana kilku nawyków często wystarcza, żeby nowe liście rosły zdrowe.
 
 ![Brązowe i zaschnięte końcówki liści roślin doniczkowych](/assets/img/brazowe-liscie.webp.jpg)
 
@@ -13,9 +13,9 @@ Zasychające końcówki liści to częsty problem w sezonie grzewczym. Liście r
 
 ### Suche powietrze w ogrzewanym mieszkaniu
 
-Ogrzewanie wysusza powietrze w pomieszczeniach. Zimą wilgotność w domu potrafi spaść do ok. 20%. Większość roślin doniczkowych najlepiej rośnie przy wilgotności ok. 35–45%. Wiele popularnych gatunków pochodzi z tropików, gdzie powietrze jest dużo wilgotniejsze.
+**Ogrzewanie wysusza** powietrze w pomieszczeniach. Zimą wilgotność w domu potrafi spaść do **ok. 20%**. Większość roślin doniczkowych najlepiej rośnie przy wilgotności **ok. 35–45%**. Wiele popularnych gatunków pochodzi z tropików, gdzie powietrze jest dużo wilgotniejsze.
 
-W ciepłym i suchym powietrzu liście tracą wodę szybciej, niż korzenie są w stanie ją uzupełnić. Dlatego końcówki mogą zasychać nawet wtedy, gdy ziemia w doniczce jest wilgotna. Niska wilgotność powietrza to najczęstsza przyczyna brązowych końcówek liści.
+W ciepłym i suchym powietrzu liście tracą wodę szybciej, niż korzenie są w stanie ją uzupełnić. Dlatego końcówki mogą zasychać nawet wtedy, gdy ziemia w doniczce jest wilgotna. **Niska wilgotność powietrza** to najczęstsza przyczyna brązowych końcówek liści.
 
 ### Kaloryfer i zimne przeciągi
 
@@ -23,7 +23,7 @@ Roślina ustawiona tuż nad kaloryferem albo przy nawiewie ciepłego powietrza w
 
 ### Nieregularne podlewanie
 
-Brązowe końcówki pojawiają się, gdy ziemia zbyt długo pozostaje sucha między podlewaniami. Szkodzi też podlewanie na zmianę za mało i za dużo. Nadmiar wody ogranicza dostęp korzeni do tlenu i sprzyja ich gniciu. Uszkodzone korzenie gorzej pobierają wodę. Objawy na liściach wyglądają wtedy podobnie jak przy przesuszeniu.
+**Brązowe końcówki** pojawiają się, gdy ziemia zbyt długo pozostaje sucha między podlewaniami. Szkodzi też podlewanie na zmianę za mało i za dużo. Nadmiar wody ogranicza dostęp korzeni do tlenu i sprzyja ich gniciu. Uszkodzone korzenie gorzej pobierają wodę. Objawy na liściach wyglądają wtedy podobnie jak przy przesuszeniu.
 
 ### Za dużo nawozu
 
@@ -41,11 +41,11 @@ Ciepłe i suche powietrze sprzyja przędziorkom. Te drobne szkodniki żerują na
 
 ## Co zrobić, gdy końcówki liści zasychają
 
-Brązowa część liścia już się nie zregeneruje. Zmiany w pielęgnacji chronią przede wszystkim nowe liście.
+Brązowa część liścia już się **nie zregeneruje**. Zmiany w pielęgnacji chronią przede wszystkim nowe liście.
 
 ### Zwiększenie wilgotności powietrza
 
-Najskuteczniejszym sposobem jest nawilżacz powietrza. Pomaga też ustawienie roślin w grupie. Rośliny oddają wodę przez liście i razem tworzą wilgotniejsze otoczenie.
+Najskuteczniejszym sposobem jest **nawilżacz powietrza**. Pomaga też ustawienie roślin w grupie. Rośliny oddają wodę przez liście i razem tworzą wilgotniejsze otoczenie.
 
 Dobrze sprawdza się taca z keramzytem lub żwirem i wodą. Doniczka stoi na kamykach, a woda nie sięga jej dna. Woda paruje i nawilża powietrze wokół rośliny.
 
@@ -53,13 +53,13 @@ Zraszanie liści daje krótkotrwały efekt. Woda szybko odparowuje i wilgotnoś�
 
 ### Zmiana miejsca
 
-Rośliny lepiej odsunąć od kaloryfera i nawiewów ciepłego powietrza. Na czas wietrzenia najlepiej zdjąć je z parapetu. Stabilna temperatura bez nagłych zmian zmniejsza stres rośliny.
+Rośliny lepiej **odsunąć od kaloryfera** i nawiewów ciepłego powietrza. Na czas wietrzenia najlepiej zdjąć je z parapetu. Stabilna temperatura bez nagłych zmian zmniejsza stres rośliny.
 
 ![Rośliny doniczkowe ustawione na parapecie](/assets/img/rosliny-w-domu.webp.jpg)
 
 ### Podlewanie dopasowane do zimy
 
-Zimą większość roślin potrzebuje mniej wody niż latem. Mniej wody nie oznacza jednak przesuszania. Przed podlaniem trzeba sprawdzić palcem, czy ziemia przeschła pod powierzchnią. Roślinę podlewa się obficie, aż woda wypłynie otworami w dnie doniczki. Wodę z podstawki należy wylać.
+Zimą większość **roślin** potrzebuje mniej wody niż latem. Mniej wody nie oznacza jednak przesuszania. Przed podlaniem trzeba sprawdzić palcem, czy ziemia przeschła pod powierzchnią. Roślinę podlewa się obficie, aż woda wypłynie otworami w dnie doniczki. Wodę z podstawki należy wylać.
 
 ![Podlewanie roślin doniczkowych](/assets/img/podlewanie-roslin.webp.jpg)
 
@@ -71,11 +71,11 @@ Przy mocno zasolonym podłożu lepiej przesadzić roślinę do świeżej ziemi. 
 
 ### Przycięcie suchych końcówek
 
-Suche końcówki można obciąć ostrymi nożyczkami. Cięcie najlepiej prowadzić zgodnie z naturalnym kształtem liścia. Wtedy jest prawie niewidoczne. Przycięcie poprawia wygląd rośliny, ale nie usuwa przyczyny. Bez zmian w pielęgnacji końcówki zaczną zasychać ponownie.
+**Suche końcówki** można obciąć ostrymi nożyczkami. Cięcie najlepiej prowadzić zgodnie z naturalnym kształtem liścia. Wtedy jest prawie niewidoczne. Przycięcie poprawia wygląd rośliny, ale nie usuwa przyczyny. Bez zmian w pielęgnacji końcówki zaczną zasychać ponownie.
 
 ## Rośliny najbardziej wrażliwe na suche powietrze
 
-Brązowe końcówki liści szczególnie często pojawiają się u dracen i zielistek. Wrażliwe są też kalatee, maranty i kordyliny. Bardzo źle suche powietrze znoszą paprocie. U tych roślin zimą trzeba szczególnie pilnować wilgotności i regularnego podlewania.
+**Brązowe końcówki liści** szczególnie często pojawiają się u dracen i zielistek. Wrażliwe są też kalatee, maranty i kordyliny. Bardzo źle suche powietrze znoszą paprocie. U tych roślin zimą trzeba szczególnie pilnować wilgotności i regularnego podlewania.
 
 Kaktusy i większość sukulentów dobrze radzą sobie w suchym powietrzu. U nich zasychanie końcówek rzadko wynika z niskiej wilgotności.
 
