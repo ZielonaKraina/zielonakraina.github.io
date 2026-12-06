@@ -7,6 +7,8 @@ category: "Problemy i choroby"
 
 Zasychające końcówki liści to częsty problem w sezonie grzewczym. Liście roślin doniczkowych brązowieją na końcach, wysychają i robią się kruche. Dotyczy to dracen, zielistek, kalatei i wielu innych gatunków. Zwykle nie stoi za nim choroba, tylko warunki w mieszkaniu. Zmiana kilku nawyków często wystarcza, żeby nowe liście rosły zdrowe.
 
+![Zaschnięte i brązowe liście rośliny](/assets/img/brazowe-liscie.webp)
+
 ## Dlaczego zimą zasychają końcówki liści
 
 ### Suche powietrze w ogrzewanym mieszkaniu
@@ -53,9 +55,13 @@ Zraszanie liści daje krótkotrwały efekt. Woda szybko odparowuje i wilgotnoś�
 
 Rośliny lepiej odsunąć od kaloryfera i nawiewów ciepłego powietrza. Na czas wietrzenia najlepiej zdjąć je z parapetu. Stabilna temperatura bez nagłych zmian zmniejsza stres rośliny.
 
+![Rośliny doniczkowe ustawione na parapecie](/assets/img/rosliny-w-domu.webp)
+
 ### Podlewanie dopasowane do zimy
 
 Zimą większość roślin potrzebuje mniej wody niż latem. Mniej wody nie oznacza jednak przesuszania. Przed podlaniem trzeba sprawdzić palcem, czy ziemia przeschła pod powierzchnią. Roślinę podlewa się obficie, aż woda wypłynie otworami w dnie doniczki. Wodę z podstawki należy wylać.
+
+![Podlewanie rośliny doniczkowej](/assets/img/podlewanie-roslin.webp)
 
 ### Przepłukanie podłoża
 
